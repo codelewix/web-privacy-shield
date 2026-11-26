@@ -8,8 +8,8 @@
 // @allFrames    true
 // @run-at       document-start
 // @grant        none
-// @updateURL    https://raw.githubusercontent.com/kevorteg/web-privacy-shield/main/scripts/popups-block.user.js
-// @downloadURL  https://raw.githubusercontent.com/kevorteg/web-privacy-shield/main/scripts/popups-block.user.js
+// @updateURL    https://raw.githubusercontent.com/codelewix/web-privacy-shield/main/scripts/popups-block.user.js
+// @downloadURL  https://raw.githubusercontent.com/codelewix/web-privacy-shield/main/scripts/popups-block.user.js
 // @license      MIT
 // ==/UserScript==
 
